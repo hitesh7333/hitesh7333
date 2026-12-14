@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Hitesh
 
-<!--
-**hitesh7333/hitesh7333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building practical AI utilities, Python automation scripts, and developer tools.
 
-Here are some ideas to get you started:
+### Featured Work
+- **AI & Automation Pack** (`ai-automation-projects`): 18 hands-on Python projects covering CLI assistants, prompt builders, intent chatbots, RAG search, log extractors, task runners, and repo utilities[cite: 2, 43, 45].
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech & Tools
+- **Languages & Runtime:** Python, Bash / CLI
+- **Focus Areas:** AI workflows, automation scripts, data parsing, developer tooling
+
+### Connect
+- **GitHub:** [github.com/hitesh7333](https://github.com/hitesh7333)[cite: 45]
