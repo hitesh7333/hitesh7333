@@ -2,7 +2,7 @@
 
 **Developer building practical AI tools, automation scripts, and clean web apps.**
 
-I turn small, useful ideas into working products — from an offline-first finance app to AI-assisted developer tools. I care about clear code, simple design, and projects that actually run.
+I turn small, useful ideas into working products — from an offline-first finance app to playful browser tools. I care about clear code, simple design, and projects that actually run.
 
 ---
 
@@ -12,9 +12,23 @@ I turn small, useful ideas into working products — from an offline-first finan
 |---|---|---|
 | [**My Expense Tracker**](https://github.com/hitesh7333/my-expense-tracker) | Offline-first personal finance app: accounts, budgets, bills, recurring transactions, reports, calendar view, and PIN lock | React 19 · TypeScript · Vite · Tailwind CSS · Gemini API |
 | [**AI Automation Projects**](https://github.com/hitesh7333/ai-automation-projects) | 18 standalone Python mini-projects: CLI AI assistant, RAG document search, intent chatbot, summarizer, task queue runner, API health monitor, and more | Python |
+| [**github-wrapped**](https://github.com/hitesh7333/github-wrapped) | Turn any public GitHub profile into a fun Wrapped-style report — terminal, HTML, or JSON | Python |
 | [**Mega AI Chat**](https://github.com/hitesh7333/Chat-gpt-clon) · [**Live demo**](https://chat-gpt-clon.vercel.app) | ChatGPT-style chat app with saved history and a serverless OpenAI backend | JavaScript · Vercel · OpenAI API |
-| [**Reflex — Reaction Time Challenge**](https://github.com/hitesh7333/reaction-time-challenge) | Browser game that measures your reaction speed, round by round, with a personal best | HTML · CSS · JavaScript |
 | [**Repo Quest**](https://github.com/hitesh7333/repo-quest) | AI-guided onboarding tool for exploring unfamiliar GitHub codebases *(in progress)* | Planned |
+
+---
+
+## 🎮 Fun in the Browser
+
+Small tools you can open and use right away — no install needed.
+
+| Project | Live demo | What it does |
+|---|---|---|
+| [**ASCII Cam**](https://github.com/hitesh7333/ascii-cam) | [Open](https://hitesh7333.github.io/ascii-cam/) | Turns your webcam or any image into live ASCII art |
+| [**Palette Pop**](https://github.com/hitesh7333/palette-pop) | [Open](https://hitesh7333.github.io/palette-pop/) | Pulls a clean color palette from any image, with CSS / JSON / PNG export |
+| [**Typing Speed Test**](https://github.com/hitesh7333/typing-speed-test) | [Open](https://hitesh7333.github.io/typing-speed-test/) | Measures your WPM and accuracy in 15, 30, or 60 seconds |
+| [**Regex Lab**](https://github.com/hitesh7333/regex-lab) | [Open](https://hitesh7333.github.io/regex-lab/) | Live regex tester with match highlighting, groups, and replace preview |
+| [**Reflex — Reaction Time Challenge**](https://github.com/hitesh7333/reaction-time-challenge) | [Open repo](https://github.com/hitesh7333/reaction-time-challenge) | Browser game that measures your reaction speed, round by round |
 
 ---
 
@@ -40,6 +54,7 @@ I turn small, useful ideas into working products — from an offline-first finan
 
 - **Repo Quest** — an AI-guided tool that helps developers understand unfamiliar codebases faster.
 - Growing **AI Automation Projects** with more practical, well-documented Python tools.
+- Building more small browser tools with **zero dependencies**.
 
 ---
 
