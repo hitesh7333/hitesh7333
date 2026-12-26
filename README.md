@@ -10,7 +10,7 @@ I build complete, working products end to end: React + TypeScript apps, Python a
 
 - **Flagship app** — [My Expense Tracker](https://github.com/hitesh7333/my-expense-tracker): offline-first personal finance app built with React 19, TypeScript, Vite, and Tailwind CSS
 - **Automation** — [18 Python mini-projects](https://github.com/hitesh7333/ai-automation-projects): RAG document search, intent chatbot, prompt builder, task queue runner, API health monitor, changelog generator, and more
-- **Live demos** — 5 browser apps with zero dependencies, all open and usable in one click
+- **Live demos** — live links for my web projects: Expense Tracker, ASCII Cam, Palette Pop, Typing Speed Test, and Regex Lab
 - **Open to** — developer roles, internships, and collaboration
 
 ---
@@ -22,7 +22,7 @@ I build complete, working products end to end: React + TypeScript apps, Python a
 | 1 | [**My Expense Tracker**](https://github.com/hitesh7333/my-expense-tracker) | Offline-first personal finance app: accounts, budgets, bills, recurring transactions, reports, calendar view, PIN lock, Gemini API features, and an Android APK build pipeline (Capacitor + GitHub Actions) | [Open app](https://ai.studio/apps/dff49e2d-9680-4f19-8bc8-f230375c073d5) | React 19 · TypeScript · Vite · Tailwind CSS · Gemini API · GitHub Actions |
 | 2 | [**AI Automation Projects**](https://github.com/hitesh7333/ai-automation-projects) | 18 standalone Python tools for AI workflows and everyday automation — most use only the standard library (no `pip install`) | [Repo](https://github.com/hitesh7333/ai-automation-projects) | Python |
 | 3 | [**github-wrapped**](https://github.com/hitesh7333/github-wrapped) | CLI that turns any public GitHub profile into a Wrapped-style report: persona, top languages, recent activity, top project, builder score — terminal, HTML, or JSON | [Repo](https://github.com/hitesh7333/github-wrapped) | Python · GitHub REST API |
-| 4 | [**Mega AI Chat**](https://github.com/hitesh7333/Chat-gpt-clon) | ChatGPT-style chat app with saved history (localStorage) and a serverless OpenAI backend so the API key stays on the server | [Live demo](https://chat-gpt-clon.vercel.app) | JavaScript · Vercel · OpenAI API |
+| 4 | [**Mega AI Chat**](https://github.com/hitesh7333/Chat-gpt-clon) | ChatGPT-style chat app with saved history (localStorage) and a serverless OpenAI backend so the API key stays on the server | [Repo](https://github.com/hitesh7333/Chat-gpt-clon) | JavaScript · Vercel · OpenAI API |
 | 5 | [**Regex Lab**](https://github.com/hitesh7333/regex-lab) | Live regex tester: match highlighting, positional and named capture groups, replace preview, and 6 ready-made examples | [Live demo](https://hitesh7333.github.io/regex-lab/) | HTML · CSS · JavaScript |
 
 ---
